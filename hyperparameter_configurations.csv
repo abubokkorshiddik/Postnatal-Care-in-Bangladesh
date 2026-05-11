@@ -1,0 +1,8 @@
+Model,C,Solver,Max Iter,Penalty,n_estimators,max_depth,max_features,min_samples_split,Kernel,criterion,min_samples_leaf,n_neighbors,weights,metric,learning_rate,subsample,colsample_bytree,gamma,num_leaves
+Logistic Regression,0.01,lbfgs,200,l2,,,,,,,,,,,,,,,
+Random Forest,,,,,300.0,20.0,log2,10.0,,,,,,,,,,,
+SVM,10.0,,,,,,,,Linear,,,,,,,,,,
+Decision Tree,,,,,,10.0,,2.0,,gini,10.0,,,,,,,,
+KNN,,,,,,,,,,,,21.0,uniform,manhattan,,,,,
+XGBoost,,,,,100.0,5.0,,,,,,,,,0.05,0.7,0.7,0.3,
+LightGBM,,,,,100.0,10.0,,,,,,,,,0.01,1.0,0.8,,63.0

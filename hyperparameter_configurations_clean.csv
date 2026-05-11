@@ -1,0 +1,8 @@
+Model,Parameter 1,Parameter 2,Parameter 3,Parameter 4,Parameter 5,Parameter 6
+Logistic Regression,C = 0.01,Solver = lbfgs,Max Iter = 200,Penalty = l2,-,-
+Random Forest,n_estimators = 300,max_depth = 20,max_features = log2,min_samples_split = 10,-,-
+SVM,C = 10,Kernel = Linear,Max Iter = 1000,-,-,-
+Decision Tree,max_depth = 10,criterion = gini,min_samples_split = 2,min_samples_leaf = 10,-,-
+KNN,n_neighbors = 21,weights = uniform,metric = manhattan,-,-,-
+XGBoost,n_estimators = 100,max_depth = 5,learning_rate = 0.05,subsample = 0.7,colsample_bytree = 0.7,gamma = 0.3
+LightGBM,n_estimators = 100,max_depth = 10,learning_rate = 0.01,subsample = 1.0,colsample_bytree = 0.8,num_leaves = 63
